@@ -26,7 +26,9 @@ MT4 / MT5 API 跟单软件，运行在自己的电脑/VPS 上，约 1 秒跟单�
 
 ## 下载与教程
 
-- 双下载通道，选能打开的那个：国外用户用 GitHub 下载，国内用户用网盘下载；两个通道是同一个软件，实际下载链接见商城与讨论论坛帖，版本号以商城页为准
+- 当前版本 **v0.4.23**，双下载通道，选能打开的那个，两个通道是同一个软件：
+  - 国内网盘直链（v0.4.23）：https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.23-win-x64-standalone.zip （解压后运行 XinhuiCopyClient.exe；已装旧版的启动后会自动提示升级）
+  - 国外 GitHub 入口：https://github.com/mo521982/t4-mt5-copy-trading/tree/main/promo （本 promo 页即国外入口；zip 二进制未放 GitHub 仓库，国外用户从本页点上面的网盘直链下载同一个 v0.4.23 zip）
 - 使用教程：https://2xinhui.com/article/xinhui-api-copy-tutorial/
 - 讨论论坛：https://bbs.2xinhui.com
 

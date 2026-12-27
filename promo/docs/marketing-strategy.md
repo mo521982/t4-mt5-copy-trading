@@ -1,7 +1,7 @@
 # API 跟单软件营销策略
 
 > 版本口径：2026-12-27 新口径。本文是执行文档，不是对外文案合集；所有对外发布仍须按各渠道规则走批准流程（见第 6、10 节）。
-> 核心入口：手机端管理 https://ea.2xinhui.com/copy-h5/ ｜ 使用教程 https://2xinhui.com/article/xinhui-api-copy-tutorial/ ｜ 商城 https://shop.910520.xyz （商品 #6476，X 币卡）｜ 讨论论坛 https://bbs.2xinhui.com （thread-709 / thread-714）｜ EA 信号站 https://ea.2xinhui.com ｜ TG https://t.me/xinhui8888 ｜ 双下载：国外 GitHub、国内网盘（实际链接见商城/论坛帖）
+> 核心入口：手机端管理 https://ea.2xinhui.com/copy-h5/ ｜ 使用教程 https://2xinhui.com/article/xinhui-api-copy-tutorial/ ｜ 商城 https://shop.910520.xyz （商品 #6476，X 币卡）｜ 讨论论坛 https://bbs.2xinhui.com （thread-709 / thread-714）｜ EA 信号站 https://ea.2xinhui.com ｜ TG https://t.me/xinhui8888 ｜ 双下载 v0.4.23：国外 GitHub 入口 https://github.com/mo521982/t4-mt5-copy-trading/tree/main/promo 、国内网盘直链 https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.23-win-x64-standalone.zip
 
 ---
 
@@ -19,7 +19,7 @@
 | 风控说法 | **浮亏跟单**；默认关 |
 | 手机说法 | **手机端管理**：ea.2xinhui.com/copy-h5/ |
 | 讨论论坛 | **bbs.2xinhui.com**（thread-709 / thread-714） |
-| 双下载 | **国外 GitHub、国内网盘**双通道，同一个软件；实际链接见商城/论坛帖，发布前逐个点开验证 |
+| 双下载 | **国外 GitHub 入口、国内网盘直链**双通道，同一个软件 v0.4.23；GitHub https://github.com/mo521982/t4-mt5-copy-trading/tree/main/promo ，网盘 https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.23-win-x64-standalone.zip ，发布前逐个点开验证 |
 | 教程 | https://2xinhui.com/article/xinhui-api-copy-tutorial/ |
 
 **一句话对外版：**
@@ -484,7 +484,7 @@
 
 - 手机端管理：https://ea.2xinhui.com/copy-h5/
 - 使用教程：https://2xinhui.com/article/xinhui-api-copy-tutorial/
-- 双下载：国外 GitHub（https://github.com/mo521982/t4-mt5-copy-trading ）、国内网盘（实际链接见商城/论坛帖）
+- 双下载 v0.4.23：国外 GitHub 入口（https://github.com/mo521982/t4-mt5-copy-trading/tree/main/promo ，zip 二进制未放 GitHub 仓库，国外用户从 promo 页点网盘直链）、国内网盘直链（https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.23-win-x64-standalone.zip）
 - EA 信号站：https://ea.2xinhui.com
 - 商城（X 币卡 #6476）：https://shop.910520.xyz
 - 讨论论坛：https://bbs.2xinhui.com （thread-709 产品帖 / thread-714 X 币购买充值教程）
