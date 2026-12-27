@@ -1,6 +1,8 @@
 # MT4和MT5互相跟单：XINHUI API 跟单软件思维导图
 
-高清 PNG 版由 `assets/make_mindmap.py` 生成（`python3 make_mindmap.py`，数据在 `assets/mindmap_data.json`）。
+![思维导图](../assets/mindmap.png)
+
+高清 PNG 版：`assets/mindmap.png`（3200×2500，2026-12-27 更新，图中商城域名为 shop.2xinhui.com），由 `assets/make_mindmap.py` 生成（`python3 make_mindmap.py`，数据在 `assets/mindmap_data.json`）。注：当前 GitHub 连接器快照推送仅支持 UTF-8 文本，二进制 PNG 推送被拒（`is not UTF-8`），若仓库内暂未收录该 PNG，可按上述脚本重新生成。
 
 ```mermaid
 mindmap
@@ -48,6 +50,6 @@ mindmap
       超额买卡充值
 ```
 
-联系：shop.910520.xyz · ea.2xinhui.com · 讨论论坛 bbs.2xinhui.com · TG t.me/xinhui8888
+联系：shop.2xinhui.com · ea.2xinhui.com · 讨论论坛 bbs.2xinhui.com · TG t.me/xinhui8888
 
 风险提示：本软件是跟单工具，不承诺任何收益，交易有风险，建议先用模拟账户测试。

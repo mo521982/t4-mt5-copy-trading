@@ -13,7 +13,9 @@ MT4和MT5互相跟单。一个软件，管全部账号。
 
 不用挂 EA，不用开 MT4/MT5 终端：软件通过 API 直连券商服务器跟单，运行在自己的电脑/VPS 上，信号开单、平仓，你的跟单账号自动同步，同步延迟约 1 秒（受网络和券商服务器影响）。MT4 喊单可以带 MT5 跟单，MT5 喊单也可以带 MT4 跟单，不要求喊单和跟单是同一个平台。一台 VPS 可挂 50-100 个账户（看 VPS 配置、网络和券商服务器，账号越多建议配置越高）。
 
-[思维导图](docs/mindmap.md)（高清 PNG 由 `assets/make_mindmap.py` 生成，数据在 `assets/mindmap_data.json`）
+![思维导图](assets/mindmap.png)
+
+> 思维导图高清 PNG：`assets/mindmap.png`（3200×2500，2026-12-27 更新，图中商城域名为 shop.2xinhui.com）。注：当前 GitHub 连接器快照推送仅支持 UTF-8 文本，二进制 PNG 推送被拒（`is not UTF-8`），若仓库内暂未收录该 PNG，可由 `assets/make_mindmap.py` + `assets/mindmap_data.json` 重新生成；Mermaid 版见 [docs/mindmap.md](docs/mindmap.md)。
 
 ## 小词典（先看懂这几个词）
 
