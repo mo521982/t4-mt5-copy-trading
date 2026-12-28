@@ -2,7 +2,7 @@
 
 [中文说明](README.md) · **English guide**
 
-> **Language note:** this page is the English guide. The current Windows client interface is in Chinese; use this guide alongside the screenshots in the Chinese tutorial. An English client interface is not included in v0.4.23.
+> **Language note:** this page is the English guide. v0.4.24 includes a full English interface with a Chinese/English toggle (login window top-right, main window header "EN / 中文"); restart to apply. First launch follows the Windows display language.
 
 ## In 30 seconds
 
@@ -15,14 +15,14 @@
 
 ## Download
 
-Current version: **v0.4.23**
+Current version: **v0.4.24**
 
-- **GitHub Release (recommended outside mainland China):** https://github.com/mo521982/t4-mt5-copy-trading/releases/tag/v0.4.23
-- **Direct ZIP:** https://github.com/mo521982/t4-mt5-copy-trading/releases/download/v0.4.23/xinhui-copy-client-v0.4.23-win-x64-standalone.zip
-- **China mirror:** https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.23-win-x64-standalone.zip
+- **GitHub Release (recommended outside mainland China):** https://github.com/mo521982/t4-mt5-copy-trading/releases/tag/v0.4.24
+- **Direct ZIP:** https://github.com/mo521982/t4-mt5-copy-trading/releases/download/v0.4.24/xinhui-copy-client-v0.4.24-win-x64-standalone.zip
+- **China mirror:** https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.24-win-x64-standalone.zip
 
-ZIP size: **70,942,617 bytes**  
-SHA256: `473937e60107caa5fd2a44416d47b86d66d6c5fd0978cfe9bc7c54bd73cb10ca`
+ZIP size: **70,810,612 bytes**  
+SHA256: `6370e3edd1db49d1419439cee660a1cb829d575e8fe7edb512f4954177abe7dd`
 
 Do not run the file if the checksum does not match. Windows SmartScreen may warn because the program is unsigned; verify the source and SHA256 first, then choose **More info → Run anyway** if you decide to proceed.
 

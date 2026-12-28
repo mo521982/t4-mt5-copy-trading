@@ -103,12 +103,12 @@ MT4和MT5互相跟单。一个软件，管全部账号。
 
 ## 下载与校验
 
-当前版本 **v0.4.23**，双下载通道，选能打开的那个，两个通道是同一个软件：
+当前版本 **v0.4.24**，双下载通道，选能打开的那个，两个通道是同一个软件：
 
-- 国外 GitHub Release 直链：https://github.com/mo521982/t4-mt5-copy-trading/releases/tag/v0.4.23
-- 国内网盘直链（v0.4.23）：https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.23-win-x64-standalone.zip
+- 国外 GitHub Release 直链：https://github.com/mo521982/t4-mt5-copy-trading/releases/tag/v0.4.24
+- 国内网盘直链（v0.4.24）：https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.24-win-x64-standalone.zip
 
-- 下载校验：v0.4.23 zip 大小 **70,942,617 字节**，SHA256 **473937e60107caa5fd2a44416d47b86d66d6c5fd0978cfe9bc7c54bd73cb10ca**，校验对不上不要运行。
+- 下载校验：v0.4.24 zip 大小 **70,810,612 字节**，SHA256 **6370e3edd1db49d1419439cee660a1cb829d575e8fe7edb512f4954177abe7dd**，校验对不上不要运行。
 - 解压到一个固定的文件夹（比如 D:\XinhuiAPI），不要在压缩包里直接运行；解压后双击 **XinhuiCopyClient.exe** 打开软件（已装旧版的启动后会自动提示升级）。软件文件夹里的 servers.ini 是内置服务器列表，不要删、不要改名。
 - 系统要求：Windows 10 / Server 2016 以上 64 位，免安装解压即用。**Mac 不能直接运行**，需租 Windows VPS，或在 Mac 上用虚拟机装 Windows 后再运行（长期跟单更推荐 Windows VPS 24 小时开机）。SmartScreen 弹窗是未签名软件常见提示，确认来源和校验一致再点「仍要运行」。
 
