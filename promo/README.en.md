@@ -2,7 +2,7 @@
 
 [中文说明](README.md) · **English guide**
 
-> **Language note:** this page is the English guide. v0.4.24 includes a full English interface with a Chinese/English toggle (login window top-right, main window header "EN / 中文"); restart to apply. First launch follows the Windows display language.
+> **Language note:** this page is the English guide. v0.4.25 includes a full English interface with a Chinese/English toggle (login window top-right, main window header "EN / 中文"); restart to apply. First launch follows the Windows display language.
 
 ## In 30 seconds
 
@@ -15,14 +15,14 @@
 
 ## Download
 
-Current version: **v0.4.24**
+Current version: **v0.4.25**
 
-- **GitHub Release (recommended outside mainland China):** https://github.com/mo521982/t4-mt5-copy-trading/releases/tag/v0.4.24
-- **Direct ZIP:** https://github.com/mo521982/t4-mt5-copy-trading/releases/download/v0.4.24/xinhui-copy-client-v0.4.24-win-x64-standalone.zip
-- **China mirror:** https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.24-win-x64-standalone.zip
+- **GitHub Release (recommended outside mainland China):** https://github.com/mo521982/t4-mt5-copy-trading/releases/tag/v0.4.25
+- **Direct ZIP:** https://github.com/mo521982/t4-mt5-copy-trading/releases/download/v0.4.25/xinhui-copy-client-v0.4.25-win-x64-standalone.zip
+- **China mirror:** https://pan.2xinhui.com/d/Koofr/XINHUI%20API%E8%B7%9F%E5%8D%95/xinhui-copy-client-v0.4.25-win-x64-standalone.zip
 
-ZIP size: **70,810,612 bytes**  
-SHA256: `6370e3edd1db49d1419439cee660a1cb829d575e8fe7edb512f4954177abe7dd`
+ZIP size: **70,979,305 bytes**  
+SHA256: `fe2fbded5c6cc2c7d751692ff53275e07a82b7e0164d2994eb68e7b7adf2a186`
 
 Do not run the file if the checksum does not match. Windows SmartScreen may warn because the program is unsigned; verify the source and SHA256 first, then choose **More info → Run anyway** if you decide to proceed.
 
@@ -66,8 +66,9 @@ Extract the ZIP to a fixed folder (for example `D:\XinhuiAPI`) and run `XinhuiCo
 - MT4/MT5 cross-copying with free master/follower combinations.
 - Copies trades opened after copying starts; closes are synchronized automatically.
 - Lot modes per follower: equity scaling, equal lots with multiplier, or fixed lots.
-- 433 built-in broker servers; you can also enter a server address and port manually.
+- 442 built-in broker servers (including WeTrade); you can also enter a server address and port manually.
 - Manual catch-up for missed trades: one account or all accounts, with preview and confirmation first. It never auto-catches up.
+- **Follow by layer** (martingale, off by default): tick "Follow by layer" in the strategy editor and set the starting layer (default layer 3); layers count per symbol and direction, earlier layers are not followed, and copying starts from the layer you set.
 - Automatic updates without losing configuration.
 - Symbol mapping for brokers that use different names, such as `GOLD` ⇄ `XAUUSD` or `XAUUSD` ⇄ `XAUUSD.m`.
 - Strategy market for subscribing to third-party strategies or publishing your own after review. Providers set daily/monthly/free pricing and receive 70% of subscription income; the platform receives 30%.
@@ -146,7 +147,7 @@ Also check contract size. For example, one gold lot may represent 100 ounces at 
 ## FAQ
 
 **It cannot connect. What should I check?**  
-Check the broker server, MT4 vs MT5 selection, account number, and password type: investor password for masters, main password for followers. Confirm the computer/VPS is online. Broker maintenance and weekends can also prevent connection or trading. If your broker is not among the 433 built-in servers, enter its server address/port manually or contact us.
+Check the broker server, MT4 vs MT5 selection, account number, and password type: investor password for masters, main password for followers. Confirm the computer/VPS is online. Broker maintenance and weekends can also prevent connection or trading. If your broker is not among the 442 built-in servers, enter its server address/port manually or contact us.
 
 **The master opened a trade but my follower did not. Why?**  
 Check that the client stayed online, copying is enabled, and the trade opened after copying started. Then check symbol mapping, minimum lot size, margin/balance, floating-loss-copying threshold, and X-coin balance.
